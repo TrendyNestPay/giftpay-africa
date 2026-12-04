@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "GiftPay Africa",
+    "slug": "giftpay-africa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.giftpay.africa" },
+    "android": { "package": "com.giftpay.africa" },
+    "plugins": [
+      ["expo-image-picker", { "photosPermission": "Allow GiftPay to access your photos to upload gift card images." }]
+    ]
+  }
+}
