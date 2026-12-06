@@ -1,1 +1,1 @@
-# giftpay-africa
+# giftpayafrica
