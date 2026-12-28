@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "GiftPay Africa",
-    "slug": "giftpay-africa",
+    "name": "giftpayafrica",
+    "slug": "giftpayafrica",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
