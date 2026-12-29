@@ -19,7 +19,7 @@ const DEF = {
 };
 const LIGHT = { bg: '#f4f6fb', card: '#ffffff', text: '#0f172a', mute: '#64748b', line: '#e2e8f0' };
 const DARK = { bg: '#0b1220', card: '#131c2e', text: '#e8edf7', mute: '#8a98b3', line: '#22304a' };
-const BRAND = '#10b981', BAD = '#ef4444', WARN = '#f59e0b';
+const BRAND = '#10b981', BAD = '#ef4444';
 const usd = n => '$' + n.toLocaleString(undefined, { maximumFractionDigits: 2 });
 const fmt = (c, n) => CUR[c].s + n.toLocaleString(undefined, { maximumFractionDigits: 2 });
 const clone = o => JSON.parse(JSON.stringify(o));
